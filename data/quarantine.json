@@ -269,9 +269,6 @@
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:geocomply-2": {
-    "consecutive_failures": 1
-  },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
   },
