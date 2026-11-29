@@ -260,9 +260,6 @@
   "lever:beta": {
     "consecutive_failures": 3
   },
-  "lever:brooksrunning": {
-    "consecutive_failures": 1
-  },
   "lever:butcherbox": {
     "consecutive_failures": 3
   },
@@ -272,10 +269,7 @@
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:coupa": {
-    "consecutive_failures": 1
-  },
-  "lever:erg": {
+  "lever:geocomply-2": {
     "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
