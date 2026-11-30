@@ -107,6 +107,9 @@
   "greenhouse:capitalrx": {
     "consecutive_failures": 3
   },
+  "greenhouse:carbondirect": {
+    "consecutive_failures": 1
+  },
   "greenhouse:classpass": {
     "consecutive_failures": 3
   },
@@ -115,6 +118,9 @@
   },
   "greenhouse:climateai": {
     "consecutive_failures": 3
+  },
+  "greenhouse:cobaltio": {
+    "consecutive_failures": 1
   },
   "greenhouse:coursera": {
     "consecutive_failures": 3
@@ -131,6 +137,9 @@
   "greenhouse:designmehair": {
     "consecutive_failures": 3
   },
+  "greenhouse:diligentrobotics": {
+    "consecutive_failures": 1
+  },
   "greenhouse:embrace": {
     "consecutive_failures": 3
   },
@@ -142,6 +151,9 @@
   },
   "greenhouse:galileofinancialtechnologies": {
     "consecutive_failures": 3
+  },
+  "greenhouse:gelberhandshake": {
+    "consecutive_failures": 1
   },
   "greenhouse:glossgenius": {
     "consecutive_failures": 3
@@ -158,11 +170,20 @@
   "greenhouse:hivewatch": {
     "consecutive_failures": 3
   },
+  "greenhouse:horizonsurgicalsystems": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:hudl": {
+    "consecutive_failures": 1
+  },
   "greenhouse:iherb": {
     "consecutive_failures": 3
   },
   "greenhouse:instabase": {
     "consecutive_failures": 3
+  },
+  "greenhouse:inversionspace": {
+    "consecutive_failures": 1
   },
   "greenhouse:iterable": {
     "consecutive_failures": 3
@@ -185,8 +206,17 @@
   "greenhouse:mqreferrals": {
     "consecutive_failures": 3
   },
+  "greenhouse:ngrokinc": {
+    "consecutive_failures": 1
+  },
   "greenhouse:ottoaviation": {
     "consecutive_failures": 3
+  },
+  "greenhouse:parachutehealth": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:pmg": {
+    "consecutive_failures": 1
   },
   "greenhouse:postman": {
     "consecutive_failures": 3
@@ -211,6 +241,9 @@
   },
   "greenhouse:sixthstreet": {
     "consecutive_failures": 3
+  },
+  "greenhouse:spacex": {
+    "consecutive_failures": 1
   },
   "greenhouse:tekion": {
     "consecutive_failures": 3
@@ -239,6 +272,9 @@
   "greenhouse:withumsmithbrown": {
     "consecutive_failures": 3
   },
+  "greenhouse:workato": {
+    "consecutive_failures": 1
+  },
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
@@ -247,6 +283,9 @@
   },
   "lever:aircall": {
     "consecutive_failures": 3
+  },
+  "lever:anchorage": {
+    "consecutive_failures": 1
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -257,8 +296,14 @@
   "lever:autoroboto": {
     "consecutive_failures": 3
   },
+  "lever:beghouconsulting": {
+    "consecutive_failures": 1
+  },
   "lever:beta": {
     "consecutive_failures": 3
+  },
+  "lever:bisnow": {
+    "consecutive_failures": 1
   },
   "lever:butcherbox": {
     "consecutive_failures": 3
@@ -268,6 +313,9 @@
   },
   "lever:color": {
     "consecutive_failures": 3
+  },
+  "lever:ekimetrics": {
+    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
