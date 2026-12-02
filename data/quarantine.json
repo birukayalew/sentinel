@@ -239,23 +239,17 @@
   "greenhouse:withumsmithbrown": {
     "consecutive_failures": 3
   },
-  "lever:3pillarglobal": {
+  "greenhouse:xai": {
     "consecutive_failures": 1
   },
   "lever:AntiCapital": {
     "consecutive_failures": 3
-  },
-  "lever:CesiumAstro": {
-    "consecutive_failures": 1
   },
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
   "lever:aircall": {
     "consecutive_failures": 3
-  },
-  "lever:anchorage": {
-    "consecutive_failures": 2
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -269,14 +263,8 @@
   "lever:beta": {
     "consecutive_failures": 3
   },
-  "lever:brooksrunning": {
-    "consecutive_failures": 1
-  },
   "lever:butcherbox": {
     "consecutive_failures": 3
-  },
-  "lever:cascademgt": {
-    "consecutive_failures": 1
   },
   "lever:cgsfederal": {
     "consecutive_failures": 3
@@ -284,38 +272,14 @@
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:datalabusa": {
-    "consecutive_failures": 1
-  },
-  "lever:ekimetrics": {
-    "consecutive_failures": 2
-  },
-  "lever:go-cloudforce": {
-    "consecutive_failures": 1
-  },
-  "lever:h1": {
-    "consecutive_failures": 1
-  },
-  "lever:hive": {
-    "consecutive_failures": 1
-  },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
   },
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:ion": {
-    "consecutive_failures": 1
-  },
-  "lever:magnetforensics": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
-  },
-  "lever:plus-2": {
-    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
