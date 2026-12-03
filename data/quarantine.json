@@ -80,6 +80,9 @@
   "greenhouse:aperaaiinc": {
     "consecutive_failures": 3
   },
+  "greenhouse:apolloio": {
+    "consecutive_failures": 1
+  },
   "greenhouse:arcellx": {
     "consecutive_failures": 3
   },
@@ -240,7 +243,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:xai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:AntiCapital": {
     "consecutive_failures": 3
@@ -272,11 +275,20 @@
   "lever:color": {
     "consecutive_failures": 3
   },
+  "lever:filevine": {
+    "consecutive_failures": 1
+  },
+  "lever:gopuff": {
+    "consecutive_failures": 1
+  },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
   },
   "lever:infstones": {
     "consecutive_failures": 3
+  },
+  "lever:ion": {
+    "consecutive_failures": 1
   },
   "lever:mistral": {
     "consecutive_failures": 3
