@@ -68,6 +68,9 @@
   "greenhouse:10xgenomics": {
     "consecutive_failures": 3
   },
+  "greenhouse:abnormalsecurity": {
+    "consecutive_failures": 1
+  },
   "greenhouse:alphaawmnaearlycareers": {
     "consecutive_failures": 3
   },
@@ -81,7 +84,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:apolloio": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "greenhouse:arcellx": {
     "consecutive_failures": 3
