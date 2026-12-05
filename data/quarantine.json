@@ -69,7 +69,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:abnormalsecurity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:alphaawmnaearlycareers": {
     "consecutive_failures": 3
@@ -97,6 +97,9 @@
   },
   "greenhouse:atlassand": {
     "consecutive_failures": 3
+  },
+  "greenhouse:auctane": {
+    "consecutive_failures": 1
   },
   "greenhouse:breezeairways": {
     "consecutive_failures": 3
