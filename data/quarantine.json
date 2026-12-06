@@ -161,6 +161,9 @@
   "greenhouse:haizelabs": {
     "consecutive_failures": 3
   },
+  "greenhouse:hankooktireamericacorp": {
+    "consecutive_failures": 1
+  },
   "greenhouse:hightouch": {
     "consecutive_failures": 3
   },
@@ -184,6 +187,9 @@
   },
   "greenhouse:loop": {
     "consecutive_failures": 3
+  },
+  "greenhouse:lucidbots": {
+    "consecutive_failures": 1
   },
   "greenhouse:marqeta": {
     "consecutive_failures": 3
@@ -257,20 +263,8 @@
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
-  "lever:agile-defense": {
-    "consecutive_failures": 1
-  },
   "lever:aircall": {
     "consecutive_failures": 3
-  },
-  "lever:aledade": {
-    "consecutive_failures": 1
-  },
-  "lever:allegiantair": {
-    "consecutive_failures": 1
-  },
-  "lever:anchorage": {
-    "consecutive_failures": 1
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -283,9 +277,6 @@
   },
   "lever:beta": {
     "consecutive_failures": 3
-  },
-  "lever:bluerocktx": {
-    "consecutive_failures": 1
   },
   "lever:butcherbox": {
     "consecutive_failures": 3
