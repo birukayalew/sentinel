@@ -99,7 +99,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:auctane": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "greenhouse:breezeairways": {
     "consecutive_failures": 3
@@ -257,8 +257,20 @@
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
+  "lever:agile-defense": {
+    "consecutive_failures": 1
+  },
   "lever:aircall": {
     "consecutive_failures": 3
+  },
+  "lever:aledade": {
+    "consecutive_failures": 1
+  },
+  "lever:allegiantair": {
+    "consecutive_failures": 1
+  },
+  "lever:anchorage": {
+    "consecutive_failures": 1
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -271,6 +283,9 @@
   },
   "lever:beta": {
     "consecutive_failures": 3
+  },
+  "lever:bluerocktx": {
+    "consecutive_failures": 1
   },
   "lever:butcherbox": {
     "consecutive_failures": 3
@@ -313,8 +328,5 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
-  },
-  "lever:wpromote": {
-    "consecutive_failures": 1
   }
 }
