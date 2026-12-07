@@ -162,7 +162,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:hankooktireamericacorp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:hightouch": {
     "consecutive_failures": 3
@@ -189,7 +189,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:lucidbots": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:marqeta": {
     "consecutive_failures": 3
@@ -319,5 +319,8 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
+  },
+  "lever:wadetrim": {
+    "consecutive_failures": 1
   }
 }
