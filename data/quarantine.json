@@ -128,6 +128,9 @@
   "greenhouse:coursera": {
     "consecutive_failures": 3
   },
+  "greenhouse:cribl": {
+    "consecutive_failures": 1
+  },
   "greenhouse:cti": {
     "consecutive_failures": 3
   },
@@ -162,7 +165,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:hankooktireamericacorp": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "greenhouse:hightouch": {
     "consecutive_failures": 3
@@ -189,7 +192,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:lucidbots": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "greenhouse:marqeta": {
     "consecutive_failures": 3
@@ -319,8 +322,5 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
-  },
-  "lever:wadetrim": {
-    "consecutive_failures": 1
   }
 }
