@@ -129,7 +129,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:cribl": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "greenhouse:cti": {
     "consecutive_failures": 3
@@ -242,9 +242,6 @@
   "greenhouse:threatlocker": {
     "consecutive_failures": 3
   },
-  "greenhouse:trueanomalyinc": {
-    "consecutive_failures": 1
-  },
   "greenhouse:underdogfantasy": {
     "consecutive_failures": 3
   },
@@ -292,9 +289,6 @@
   },
   "lever:color": {
     "consecutive_failures": 3
-  },
-  "lever:geocomply-2": {
-    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
