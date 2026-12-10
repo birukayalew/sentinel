@@ -32,6 +32,9 @@
   "ashby:latitude": {
     "consecutive_failures": 3
   },
+  "ashby:lendable": {
+    "consecutive_failures": 1
+  },
   "ashby:lynk": {
     "consecutive_failures": 3
   },
@@ -208,6 +211,9 @@
   },
   "greenhouse:postman": {
     "consecutive_failures": 3
+  },
+  "greenhouse:qgenda": {
+    "consecutive_failures": 1
   },
   "greenhouse:radiantsecurity": {
     "consecutive_failures": 3
