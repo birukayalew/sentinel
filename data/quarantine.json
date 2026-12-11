@@ -17,6 +17,9 @@
   "ashby:cedar": {
     "consecutive_failures": 3
   },
+  "ashby:context": {
+    "consecutive_failures": 1
+  },
   "ashby:fractional-ai": {
     "consecutive_failures": 3
   },
@@ -33,7 +36,7 @@
     "consecutive_failures": 3
   },
   "ashby:lendable": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "ashby:lynk": {
     "consecutive_failures": 3
@@ -146,6 +149,9 @@
   "greenhouse:designmehair": {
     "consecutive_failures": 3
   },
+  "greenhouse:drivewealth": {
+    "consecutive_failures": 1
+  },
   "greenhouse:embrace": {
     "consecutive_failures": 3
   },
@@ -213,7 +219,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:qgenda": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:radiantsecurity": {
     "consecutive_failures": 3
@@ -266,6 +272,9 @@
   "greenhouse:xai": {
     "consecutive_failures": 3
   },
+  "lever:3pillarglobal": {
+    "consecutive_failures": 1
+  },
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
@@ -295,6 +304,9 @@
   },
   "lever:color": {
     "consecutive_failures": 3
+  },
+  "lever:gravie": {
+    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
