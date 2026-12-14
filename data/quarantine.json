@@ -305,6 +305,9 @@
   "lever:color": {
     "consecutive_failures": 3
   },
+  "lever:dnb": {
+    "consecutive_failures": 1
+  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -340,5 +343,8 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
+  },
+  "lever:zushealth": {
+    "consecutive_failures": 1
   }
 }
