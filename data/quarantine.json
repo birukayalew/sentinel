@@ -75,7 +75,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:60decibelsinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:abnormalsecurity": {
     "consecutive_failures": 3
@@ -96,7 +96,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:applytotruebuilt": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:arcellx": {
     "consecutive_failures": 3
@@ -165,7 +165,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:ftandinternships": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:gafg": {
     "consecutive_failures": 3
@@ -174,7 +174,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:gingerlabsinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:glossgenius": {
     "consecutive_failures": 3
@@ -204,13 +204,13 @@
     "consecutive_failures": 3
   },
   "greenhouse:jobsatphamily": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:johnsonlawgroup": {
     "consecutive_failures": 3
   },
   "greenhouse:layerzerolabs": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:liveviewtechnologiesinc": {
     "consecutive_failures": 3
@@ -227,383 +227,383 @@
   "greenhouse:matx": {
     "consecutive_failures": 3
   },
-  "greenhouse:momentenergy": {
+  "greenhouse:mizzenandmain": {
     "consecutive_failures": 1
   },
   "greenhouse:momentus": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:mongodb": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:morsecorp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:mozilla": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:mqreferrals": {
     "consecutive_failures": 3
   },
   "greenhouse:mrbeastyoutube": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:mthreerecruitingportal": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:muonspace": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:murj": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nationalpublicradioinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:naughtydog": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:neo4j": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nerostechnologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:netlify": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:neuralink": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:newrelic": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:newsbreak": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:newsela": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:newtonresearch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nex": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nextdoor": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nextinsurance66": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nflcareers": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ngrokinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nimblegravity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ninjatrader": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nisc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nmi": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nooks": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:northspyre": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nozominetworks": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ntconcepts": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nubank": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:numerix": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:nuro": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:obsidiansecurity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:oceanx": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:octaura": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:offerup": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:oklo": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:okta": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:oldcastlebuildingenvelope": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:olsson": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:omadahealth": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:omnicomhealth": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:onapsis": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:onboardmeetings": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:onxmaps": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:oodlefinance": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ooma": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:openeye": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:openfarminc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:opensesame": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:opentable": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ophelia": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:optiverprivate": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:optoinvest": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:orcasecurity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:origisenergy": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:otrcapital1": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:otter": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ottoaviation": {
     "consecutive_failures": 3
   },
   "greenhouse:oura": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:outsetmedical": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pacvue": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pagaya": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pagerduty": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pallet": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:palmettocleantech": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pansophiclearning": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:panthalassa": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pantheonpublic": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:parachutehealth": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:parallel": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:paretocaptiveservicesllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pathrobotics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pathward": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:patientpoint": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:patterndata": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:peloton": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pendartechnologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pendo": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:penninteractive": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:peregrinetechnologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:perpay": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:perryellisinternational": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:perscholashires": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:personalisinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:phoenixcontact": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:piaggiofastforward": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:picoquantitativetrading": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pingidentity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pinterest": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pinwheelapi": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pitchbookdata": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:planetlabs": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:planetscale": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:plscareers": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pmg": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:podium81": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:point72": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pointc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:pokemoncareers": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:postman": {
     "consecutive_failures": 3
   },
   "greenhouse:postscript": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:practisinglawinstitute": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:praxent": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:precisionaq": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:premierautomation": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:presencelearning": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:proconex": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:profluent": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:prolaio": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:purestorage": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:qgenda": {
     "consecutive_failures": 3
   },
   "greenhouse:quadraturecapital": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:queracomputinginc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:quince": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rab": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:racapitalmanagementllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rackner": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:radar": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:radiantsecurity": {
     "consecutive_failures": 3
   },
   "greenhouse:radixuniversity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rapp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rdccareers": {
     "consecutive_failures": 3
@@ -612,346 +612,346 @@
     "consecutive_failures": 3
   },
   "greenhouse:realchemistry": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rebuildmanufacturing": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:recursionpharmaceuticals": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:reddit": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:redwoodmaterials": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:relativity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:relaypro": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:remodelhealth": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:renaissancelearning-nam": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:resonate": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rexfordindustrial": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rfsmart": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rhombuspower": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:riotgamesup": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rise8": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:robinhood": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:roblox": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:roboforce": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rocketlab": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rocketlawyer": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rockstargames": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rpa": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rtwinvestments": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ruggedrobotics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:runwise": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:rxsense": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:salesloft": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:salientmotion": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:saltxc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:samayaai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:samsara": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:samsungresearchamericainternship": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:samsungsemiconductor": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sandstonecare": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sanmar": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sayari": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scaleai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:schonfeld": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scm": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scminternships": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scopely": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scotch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scoutai": {
     "consecutive_failures": 3
   },
   "greenhouse:scoutmotors": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:scoutspace": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:seattlesoundersfc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:secretariatadvisorsllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:seurat": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sevenresearch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sezzle": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sharkninjaoperatingllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:shein": {
     "consecutive_failures": 3
   },
   "greenhouse:shieldshealthsolutions": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:shifttechnology": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:shipbobinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:shyftsolutionsllc": {
     "consecutive_failures": 3
   },
   "greenhouse:sigmacomputing": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:signifyd95": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:silananotechnologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:silvus": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:simpletechnologysolutions": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:singlestore": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sixfold": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sixgeninc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sixthstreet": {
     "consecutive_failures": 3
   },
   "greenhouse:skhynixamerica": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:skhynixmemorysolutionsamericainc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:skildai-careers": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:skyryse": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:smartlyio": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:smartsheet": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:snorkelai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:soci": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sofi": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:solidpower": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sonatus": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sonobello": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sonothera": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sonyinteractiveentertainmentglobal": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sonypicturesimageworks": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:soundcloud71": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:spacekinetic": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:spacex": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sparksoftcorporation": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:specterops": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:speechify": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sphinxdefense": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:spycloud": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stackadapt": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stackav": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stackline": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:starburst": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stateaffairs": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stockx": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:strandtherapeutics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stratacareers": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stratolaunch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:striiminc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:stripe": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:strongpointpartners": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:subsplash": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:successkpiinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:summitpartnerslp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:supplyhouse": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:sustainabletalent": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:systemstechnologyresearch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tailscale": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:taketwo": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tastylive": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tastytrade": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tatari": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:technergetics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tecovas": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tegnainc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tekion": {
     "consecutive_failures": 3
@@ -960,52 +960,52 @@
     "consecutive_failures": 3
   },
   "greenhouse:tenon": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tenstorrent": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tenstorrentuniversity": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:terranorbitalcorporation": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:testlio": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:testnisc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thealleninstitute": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thehealthmanagementacademy": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:themuseumofscience": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thenewyorktimes": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thenuclearcompany": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thepharmacyhub": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thesciongroupllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thetradedesk": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:theweathercompany": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thinkacademyus": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:thoughtworksreferral": {
     "consecutive_failures": 3
@@ -1014,166 +1014,166 @@
     "consecutive_failures": 3
   },
   "greenhouse:tines": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tmc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:togetherai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:topsort": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:torcrobotics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:toshibaglobalcommercesolutions": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:towerresearchcapital": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tpcengineeringholdingsllc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:trace3": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tradingacademy2025": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:transmarketgroup": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tribalscale": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:trinityparktalent": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tripadvisor": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:triparc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:trueanomalyinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:trumid": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:truveta": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:tubitv": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:twilio": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:twistbioscience": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:twitch": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:twosixtechnologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:typeface": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:uareai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:uberfreight": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:udemybedi": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ujet": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ultimagenomics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:underdogfantasy": {
     "consecutive_failures": 3
   },
   "greenhouse:unitedmasterstranslation": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:unlimitedtechnology": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:upgrade": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:upstreamusa": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:usafacts": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:usaforunhcr": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:usconec": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vacasa": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vardaspace": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vast": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vegaamericas": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:verainstituteofjustice": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vercel": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:verisign": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:verkada": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:versaterm": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vestmark": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vestwell": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:via": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vikingglobalinvestors": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vipvermontinformationprocessing2": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:virtru": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:virtu": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:virturecruitinghidden": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:viseai": {
     "consecutive_failures": 3
@@ -1182,124 +1182,124 @@
     "consecutive_failures": 3
   },
   "greenhouse:visualconcepts": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vixxo": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vmlenterprisesolutions": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:voyagertechnologiesinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vscfiresecurityinc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:vulcanelements": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:walleyecapital-external-students": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:warp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wasabi": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:waterloocoop": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:waymark": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wayve": {
     "consecutive_failures": 3
   },
   "greenhouse:webflow": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wecommunications": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:weedmaps77": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:weissassetmanagement": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wheely": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:whitewatermidstream": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wilsonelser": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:withumsmithbrown": {
     "consecutive_failures": 3
   },
   "greenhouse:wonderschool": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:workato": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:workleap": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:workstream": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wpp": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wppmedia": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:wurljobs": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:xai": {
     "consecutive_failures": 3
   },
   "greenhouse:xairatherapeutics": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:xebiausa": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:xometry": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:xpengmotors": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:yesenergy": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:yext": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:youcom": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:yugabyte": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:zocdoc": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:zone5technologies": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:zoominfo": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:zscaler": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:3pillarglobal": {
     "consecutive_failures": 3
@@ -1371,6 +1371,6 @@
     "consecutive_failures": 3
   },
   "lever:zushealth": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   }
 }
