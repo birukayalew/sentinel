@@ -227,9 +227,6 @@
   "greenhouse:matx": {
     "consecutive_failures": 3
   },
-  "greenhouse:mizzenandmain": {
-    "consecutive_failures": 2
-  },
   "greenhouse:momentus": {
     "consecutive_failures": 3
   },
