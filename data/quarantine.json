@@ -1298,6 +1298,9 @@
   "greenhouse:zscaler": {
     "consecutive_failures": 3
   },
+  "lever:2os": {
+    "consecutive_failures": 1
+  },
   "lever:3pillarglobal": {
     "consecutive_failures": 3
   },
@@ -1325,11 +1328,20 @@
   "lever:butcherbox": {
     "consecutive_failures": 3
   },
+  "lever:cef": {
+    "consecutive_failures": 1
+  },
   "lever:cgsfederal": {
     "consecutive_failures": 3
   },
   "lever:color": {
     "consecutive_failures": 3
+  },
+  "lever:coupa": {
+    "consecutive_failures": 1
+  },
+  "lever:erg": {
+    "consecutive_failures": 1
   },
   "lever:gravie": {
     "consecutive_failures": 3
@@ -1339,6 +1351,12 @@
   },
   "lever:infstones": {
     "consecutive_failures": 3
+  },
+  "lever:kpler": {
+    "consecutive_failures": 1
+  },
+  "lever:luxurypresence": {
+    "consecutive_failures": 1
   },
   "lever:mistral": {
     "consecutive_failures": 3
