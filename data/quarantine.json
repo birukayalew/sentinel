@@ -1298,9 +1298,6 @@
   "greenhouse:zscaler": {
     "consecutive_failures": 3
   },
-  "lever:2os": {
-    "consecutive_failures": 1
-  },
   "lever:3pillarglobal": {
     "consecutive_failures": 3
   },
@@ -1310,8 +1307,14 @@
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
+  "lever:actian": {
+    "consecutive_failures": 1
+  },
   "lever:aircall": {
     "consecutive_failures": 3
+  },
+  "lever:allegiantair": {
+    "consecutive_failures": 1
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -1322,14 +1325,17 @@
   "lever:autoroboto": {
     "consecutive_failures": 3
   },
+  "lever:bellese": {
+    "consecutive_failures": 1
+  },
   "lever:beta": {
     "consecutive_failures": 3
   },
+  "lever:bisnow": {
+    "consecutive_failures": 1
+  },
   "lever:butcherbox": {
     "consecutive_failures": 3
-  },
-  "lever:cef": {
-    "consecutive_failures": 1
   },
   "lever:cgsfederal": {
     "consecutive_failures": 3
@@ -1337,14 +1343,17 @@
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:coupa": {
+  "lever:conversica": {
     "consecutive_failures": 1
   },
-  "lever:erg": {
+  "lever:farfetch": {
     "consecutive_failures": 1
   },
   "lever:gravie": {
     "consecutive_failures": 3
+  },
+  "lever:gynger": {
+    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
@@ -1352,14 +1361,11 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:kpler": {
-    "consecutive_failures": 1
-  },
-  "lever:luxurypresence": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
+  },
+  "lever:palantir": {
+    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
@@ -1378,6 +1384,9 @@
   },
   "lever:sprucesystems": {
     "consecutive_failures": 3
+  },
+  "lever:theodo": {
+    "consecutive_failures": 1
   },
   "lever:thinkahead": {
     "consecutive_failures": 3
