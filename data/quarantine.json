@@ -20,6 +20,9 @@
   "ashby:context": {
     "consecutive_failures": 3
   },
+  "ashby:dittoai": {
+    "consecutive_failures": 1
+  },
   "ashby:fractional-ai": {
     "consecutive_failures": 3
   },
@@ -1304,9 +1307,6 @@
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
-  "lever:CesiumAstro": {
-    "consecutive_failures": 1
-  },
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
@@ -1333,12 +1333,6 @@
   },
   "lever:color": {
     "consecutive_failures": 3
-  },
-  "lever:coupa": {
-    "consecutive_failures": 1
-  },
-  "lever:gopuff": {
-    "consecutive_failures": 1
   },
   "lever:gravie": {
     "consecutive_failures": 3
