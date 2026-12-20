@@ -21,7 +21,7 @@
     "consecutive_failures": 3
   },
   "ashby:dittoai": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "ashby:fractional-ai": {
     "consecutive_failures": 3
