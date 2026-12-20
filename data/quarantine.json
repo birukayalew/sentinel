@@ -21,7 +21,7 @@
     "consecutive_failures": 3
   },
   "ashby:dittoai": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "ashby:fractional-ai": {
     "consecutive_failures": 3
@@ -119,6 +119,9 @@
   "greenhouse:breezeairways": {
     "consecutive_failures": 3
   },
+  "greenhouse:breezecash": {
+    "consecutive_failures": 1
+  },
   "greenhouse:brooklinen": {
     "consecutive_failures": 3
   },
@@ -154,6 +157,9 @@
   },
   "greenhouse:deepmind": {
     "consecutive_failures": 3
+  },
+  "greenhouse:defenseunicorns": {
+    "consecutive_failures": 1
   },
   "greenhouse:designmehair": {
     "consecutive_failures": 3
@@ -202,6 +208,9 @@
   },
   "greenhouse:instabase": {
     "consecutive_failures": 3
+  },
+  "greenhouse:interwellhealth": {
+    "consecutive_failures": 1
   },
   "greenhouse:iterable": {
     "consecutive_failures": 3
@@ -1346,6 +1355,9 @@
   "lever:mistral": {
     "consecutive_failures": 3
   },
+  "lever:mti-inc": {
+    "consecutive_failures": 1
+  },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
   },
@@ -1363,6 +1375,9 @@
   },
   "lever:sprucesystems": {
     "consecutive_failures": 3
+  },
+  "lever:tangraminteriors": {
+    "consecutive_failures": 1
   },
   "lever:thinkahead": {
     "consecutive_failures": 3
