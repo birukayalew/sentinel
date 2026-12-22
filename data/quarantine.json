@@ -1352,9 +1352,6 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:kitware": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
   },
