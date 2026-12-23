@@ -84,7 +84,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:adelphirealworld": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:alphaawmnaearlycareers": {
     "consecutive_failures": 3
@@ -1319,17 +1319,8 @@
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
-  "lever:CesiumAstro": {
-    "consecutive_failures": 1
-  },
   "lever:SprinterHealth": {
     "consecutive_failures": 3
-  },
-  "lever:acds": {
-    "consecutive_failures": 1
-  },
-  "lever:aeratechnology": {
-    "consecutive_failures": 1
   },
   "lever:aircall": {
     "consecutive_failures": 3
@@ -1346,14 +1337,8 @@
   "lever:beta": {
     "consecutive_failures": 3
   },
-  "lever:bhvr": {
-    "consecutive_failures": 1
-  },
   "lever:butcherbox": {
     "consecutive_failures": 3
-  },
-  "lever:certik": {
-    "consecutive_failures": 1
   },
   "lever:cgsfederal": {
     "consecutive_failures": 3
@@ -1370,8 +1355,17 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
+  "lever:makpar": {
+    "consecutive_failures": 1
+  },
   "lever:mistral": {
     "consecutive_failures": 3
+  },
+  "lever:octoenergy": {
+    "consecutive_failures": 1
+  },
+  "lever:penumbrainc": {
+    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
