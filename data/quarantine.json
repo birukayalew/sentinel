@@ -1319,7 +1319,7 @@
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
-  "lever:Grid": {
+  "lever:CesiumAstro": {
     "consecutive_failures": 1
   },
   "lever:SprinterHealth": {
@@ -1334,56 +1334,32 @@
   "lever:aofl": {
     "consecutive_failures": 3
   },
-  "lever:appen-2": {
-    "consecutive_failures": 1
-  },
-  "lever:artera": {
-    "consecutive_failures": 1
-  },
   "lever:autoroboto": {
     "consecutive_failures": 3
   },
   "lever:beta": {
     "consecutive_failures": 3
   },
-  "lever:brooksrunning": {
+  "lever:bumbleinc": {
     "consecutive_failures": 1
   },
   "lever:butcherbox": {
     "consecutive_failures": 3
   },
-  "lever:capricor": {
-    "consecutive_failures": 1
-  },
   "lever:cgsfederal": {
     "consecutive_failures": 3
+  },
+  "lever:cirquedusoleil": {
+    "consecutive_failures": 1
   },
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:deepgenomics": {
-    "consecutive_failures": 1
-  },
-  "lever:economicmodeling": {
-    "consecutive_failures": 1
-  },
-  "lever:erg": {
-    "consecutive_failures": 1
-  },
-  "lever:extremenetworks": {
-    "consecutive_failures": 1
-  },
-  "lever:finix": {
-    "consecutive_failures": 1
-  },
   "lever:gopuff": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:gravie": {
     "consecutive_failures": 3
-  },
-  "lever:hermeus": {
-    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
@@ -1391,17 +1367,8 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:intropic": {
-    "consecutive_failures": 1
-  },
-  "lever:kepler": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
-  },
-  "lever:palantir": {
-    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
@@ -1421,13 +1388,28 @@
   "lever:sprucesystems": {
     "consecutive_failures": 3
   },
+  "lever:tangraminteriors": {
+    "consecutive_failures": 1
+  },
+  "lever:theodo": {
+    "consecutive_failures": 1
+  },
   "lever:thinkahead": {
     "consecutive_failures": 3
   },
   "lever:tsmg": {
     "consecutive_failures": 3
   },
-  "lever:woven-by-toyota": {
+  "lever:valkyrietrading": {
+    "consecutive_failures": 1
+  },
+  "lever:weride": {
+    "consecutive_failures": 1
+  },
+  "lever:wpromote": {
+    "consecutive_failures": 1
+  },
+  "lever:xsolla": {
     "consecutive_failures": 1
   },
   "lever:zushealth": {
