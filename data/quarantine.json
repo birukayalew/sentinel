@@ -32,6 +32,9 @@
   "ashby:iacollaborative": {
     "consecutive_failures": 3
   },
+  "ashby:icon": {
+    "consecutive_failures": 1
+  },
   "ashby:klarity-ai": {
     "consecutive_failures": 3
   },
@@ -1319,23 +1322,26 @@
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
-  "lever:BestEgg": {
-    "consecutive_failures": 1
-  },
-  "lever:EnergyVault": {
-    "consecutive_failures": 1
-  },
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
-  "lever:agile-defense": {
+  "lever:acceldata": {
+    "consecutive_failures": 1
+  },
+  "lever:acds": {
+    "consecutive_failures": 1
+  },
+  "lever:achievers": {
+    "consecutive_failures": 1
+  },
+  "lever:aeratechnology": {
     "consecutive_failures": 1
   },
   "lever:aircall": {
     "consecutive_failures": 3
   },
   "lever:aledade": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:anyscale": {
     "consecutive_failures": 3
@@ -1343,59 +1349,47 @@
   "lever:aofl": {
     "consecutive_failures": 3
   },
-  "lever:arrivelogistics": {
-    "consecutive_failures": 1
-  },
-  "lever:artera": {
+  "lever:appen-2": {
     "consecutive_failures": 1
   },
   "lever:autoroboto": {
     "consecutive_failures": 3
   },
-  "lever:bellese": {
-    "consecutive_failures": 1
-  },
   "lever:beta": {
     "consecutive_failures": 3
   },
   "lever:bluerocktx": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
-  "lever:brightmachines": {
+  "lever:brilliant": {
     "consecutive_failures": 1
   },
   "lever:bumbleinc": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "lever:butcherbox": {
     "consecutive_failures": 3
   },
   "lever:capricor": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:cgsfederal": {
     "consecutive_failures": 3
   },
-  "lever:cirquedusoleil": {
-    "consecutive_failures": 2
-  },
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:coupa": {
-    "consecutive_failures": 1
-  },
-  "lever:daniels-sharpsmart": {
+  "lever:entrata": {
     "consecutive_failures": 1
   },
   "lever:extremenetworks": {
-    "consecutive_failures": 1
-  },
-  "lever:fullscript": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "lever:gravie": {
     "consecutive_failures": 3
+  },
+  "lever:ifm-us": {
+    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
@@ -1403,20 +1397,11 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:larian": {
-    "consecutive_failures": 1
-  },
-  "lever:mcaconnect": {
+  "lever:jamcity": {
     "consecutive_failures": 1
   },
   "lever:mistral": {
     "consecutive_failures": 3
-  },
-  "lever:octoenergy": {
-    "consecutive_failures": 1
-  },
-  "lever:pditechnologies": {
-    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
@@ -1436,20 +1421,11 @@
   "lever:sprucesystems": {
     "consecutive_failures": 3
   },
-  "lever:sunsrce": {
-    "consecutive_failures": 1
-  },
   "lever:thinkahead": {
     "consecutive_failures": 3
   },
   "lever:tsmg": {
     "consecutive_failures": 3
-  },
-  "lever:veeva": {
-    "consecutive_failures": 1
-  },
-  "lever:wyetechllc": {
-    "consecutive_failures": 1
   },
   "lever:zushealth": {
     "consecutive_failures": 3
