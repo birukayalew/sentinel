@@ -33,7 +33,7 @@
     "consecutive_failures": 3
   },
   "ashby:icon": {
-    "consecutive_failures": 2
+    "consecutive_failures": 3
   },
   "ashby:klarity-ai": {
     "consecutive_failures": 3
@@ -1352,9 +1352,6 @@
   "lever:color": {
     "consecutive_failures": 3
   },
-  "lever:ekimetrics": {
-    "consecutive_failures": 1
-  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -1363,9 +1360,6 @@
   },
   "lever:infstones": {
     "consecutive_failures": 3
-  },
-  "lever:kepler": {
-    "consecutive_failures": 1
   },
   "lever:mistral": {
     "consecutive_failures": 3
