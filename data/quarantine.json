@@ -245,6 +245,24 @@
   "greenhouse:matx": {
     "consecutive_failures": 3
   },
+  "greenhouse:metron": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:mixpanel": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:mizzenandmain": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:mobilityware": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:moloco": {
+    "consecutive_failures": 1
+  },
+  "greenhouse:momentenergy": {
+    "consecutive_failures": 1
+  },
   "greenhouse:momentus": {
     "consecutive_failures": 3
   },
