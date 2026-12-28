@@ -1361,26 +1361,17 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:leverdemo-8": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
   },
-  "lever:q-ctrl": {
-    "consecutive_failures": 1
-  },
   "lever:sanctuary": {
     "consecutive_failures": 3
   },
   "lever:saronic": {
     "consecutive_failures": 3
-  },
-  "lever:saviynt": {
-    "consecutive_failures": 1
   },
   "lever:secureframe": {
     "consecutive_failures": 3
@@ -1396,6 +1387,9 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
+  },
+  "lever:wyetechllc": {
+    "consecutive_failures": 1
   },
   "lever:zushealth": {
     "consecutive_failures": 3
