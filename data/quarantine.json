@@ -1352,6 +1352,9 @@
   "lever:color": {
     "consecutive_failures": 3
   },
+  "lever:commonlit": {
+    "consecutive_failures": 1
+  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -1387,9 +1390,6 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
-  },
-  "lever:wyetechllc": {
-    "consecutive_failures": 1
   },
   "lever:zushealth": {
     "consecutive_failures": 3
