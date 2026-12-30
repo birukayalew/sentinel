@@ -1346,9 +1346,6 @@
   "lever:butcherbox": {
     "consecutive_failures": 3
   },
-  "lever:capricor": {
-    "consecutive_failures": 1
-  },
   "lever:cgsfederal": {
     "consecutive_failures": 3
   },
@@ -1356,15 +1353,12 @@
     "consecutive_failures": 3
   },
   "lever:commonlit": {
-    "consecutive_failures": 2
-  },
-  "lever:dga": {
-    "consecutive_failures": 1
+    "consecutive_failures": 3
   },
   "lever:gravie": {
     "consecutive_failures": 3
   },
-  "lever:hermeus": {
+  "lever:ibility": {
     "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
@@ -1373,16 +1367,10 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:latitudeinc": {
+  "lever:kpler": {
     "consecutive_failures": 1
   },
-  "lever:leverdemo-8": {
-    "consecutive_failures": 1
-  },
-  "lever:lexeotx": {
-    "consecutive_failures": 1
-  },
-  "lever:lyrahealth": {
+  "lever:masterycharter": {
     "consecutive_failures": 1
   },
   "lever:mistral": {
