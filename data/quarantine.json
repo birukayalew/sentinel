@@ -1355,11 +1355,17 @@
   "lever:commonlit": {
     "consecutive_failures": 3
   },
+  "lever:dga": {
+    "consecutive_failures": 1
+  },
+  "lever:eastern-communications": {
+    "consecutive_failures": 1
+  },
+  "lever:fullscript": {
+    "consecutive_failures": 1
+  },
   "lever:gravie": {
     "consecutive_failures": 3
-  },
-  "lever:ibility": {
-    "consecutive_failures": 1
   },
   "lever:inductiveautomation": {
     "consecutive_failures": 3
@@ -1367,14 +1373,14 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:kpler": {
-    "consecutive_failures": 1
-  },
-  "lever:masterycharter": {
+  "lever:lumafield": {
     "consecutive_failures": 1
   },
   "lever:mistral": {
     "consecutive_failures": 3
+  },
+  "lever:neighbor": {
+    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
