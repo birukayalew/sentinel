@@ -1322,6 +1322,9 @@
   "lever:AntiCapital": {
     "consecutive_failures": 3
   },
+  "lever:EnergyVault": {
+    "consecutive_failures": 1
+  },
   "lever:SprinterHealth": {
     "consecutive_failures": 3
   },
@@ -1355,15 +1358,6 @@
   "lever:commonlit": {
     "consecutive_failures": 3
   },
-  "lever:dga": {
-    "consecutive_failures": 1
-  },
-  "lever:eastern-communications": {
-    "consecutive_failures": 1
-  },
-  "lever:fullscript": {
-    "consecutive_failures": 1
-  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -1373,14 +1367,8 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:lumafield": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
-  },
-  "lever:neighbor": {
-    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
