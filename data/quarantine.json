@@ -180,7 +180,7 @@
     "consecutive_failures": 3
   },
   "greenhouse:fschumacherco": {
-    "consecutive_failures": 1
+    "consecutive_failures": 2
   },
   "greenhouse:ftandinternships": {
     "consecutive_failures": 3
@@ -1358,9 +1358,6 @@
   "lever:commonlit": {
     "consecutive_failures": 3
   },
-  "lever:getwingapp": {
-    "consecutive_failures": 1
-  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -1372,6 +1369,9 @@
   },
   "lever:mistral": {
     "consecutive_failures": 3
+  },
+  "lever:penumbrainc": {
+    "consecutive_failures": 1
   },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
@@ -1396,12 +1396,6 @@
   },
   "lever:tsmg": {
     "consecutive_failures": 3
-  },
-  "lever:wyetechllc": {
-    "consecutive_failures": 1
-  },
-  "lever:xsolla": {
-    "consecutive_failures": 1
   },
   "lever:zushealth": {
     "consecutive_failures": 3
