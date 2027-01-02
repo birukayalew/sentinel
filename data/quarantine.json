@@ -1331,9 +1331,6 @@
   "lever:aircall": {
     "consecutive_failures": 3
   },
-  "lever:allegiantair": {
-    "consecutive_failures": 1
-  },
   "lever:anyscale": {
     "consecutive_failures": 3
   },
@@ -1361,9 +1358,6 @@
   "lever:commonlit": {
     "consecutive_failures": 3
   },
-  "lever:crestoperations": {
-    "consecutive_failures": 1
-  },
   "lever:gravie": {
     "consecutive_failures": 3
   },
@@ -1373,20 +1367,11 @@
   "lever:infstones": {
     "consecutive_failures": 3
   },
-  "lever:longwall": {
-    "consecutive_failures": 1
-  },
   "lever:mistral": {
     "consecutive_failures": 3
   },
-  "lever:pigment": {
-    "consecutive_failures": 1
-  },
   "lever:procept-biorobotics": {
     "consecutive_failures": 3
-  },
-  "lever:reply": {
-    "consecutive_failures": 1
   },
   "lever:sanctuary": {
     "consecutive_failures": 3
@@ -1402,9 +1387,6 @@
   },
   "lever:sprucesystems": {
     "consecutive_failures": 3
-  },
-  "lever:standtogether": {
-    "consecutive_failures": 1
   },
   "lever:thinkahead": {
     "consecutive_failures": 3
